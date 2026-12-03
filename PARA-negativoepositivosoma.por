@@ -1,4 +1,4 @@
-## dizer quais são os números positivos e negativos, assim, mostrar quantos negativos tem e a soma dos positivos ##
+##  código que serve para dizer quais são os números positivos e negativos, assim, mostrar quantos negativos tem e a soma dos positivos ##
 programa {
     funcao inicio() {
         inteiro q = 0,i,sm = 0,n
